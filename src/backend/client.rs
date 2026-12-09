@@ -351,7 +351,6 @@ impl BackendClient {
             "messages": messages,
             "max_tokens": max_tokens,
             "stream": stream,
-            "reasoning_effort": "medium",
         });
         if let Some(tools) = tools {
             if !tools.is_empty() {
